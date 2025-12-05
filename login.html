@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Facebook</title>
+</head>
+<body class="bg-gradient-to-r from-slate-500 to-slate-800 flex items-center justify-center">
+    <!-- For Login Form -->
+    <div class="bg-white p-6 rounded-lg shadow-lg flex w-96 h-500 mt-20 flex-col shadow-stone-500/50">
+        <center>
+            <!-- <h3 class="text-3xl font-semibold underline">Login</h3> -->
+             <img src="icons\arcticons--sqrllogin.png" alt="icon login" class="h-16 w-16 mt-2 mb-2 shadow-lg shadow-stone-500 rounded-lg">
+        </center>
+        <form>
+            <div class="flex flex-col mt-5">
+                <input type="email" placeholder="Email" class="border border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+            </div>
+            <div class="flex flex-col mt-5">
+                <input type="password" placeholder="Password" class="border border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+            </div>
+            <div class="mt-5">
+                <center>
+                <h6>
+                    <a href="#" class="text-blue-500 hover:underline">Forgotten password?</a>
+                </h6>
+                </center>
+            </div>
+            <center>
+                <button type="submit" class="h-10 w-56 mt-6 bg-blue-500 text-white py-2 rounded-lg hover:bg-gradient-to-r from-violet-600 to-indigo-600 transition duration-300 shadow-lg shadow-stone-500">Login</button>
+            </center>
+            <div class="mt-5" >
+                <center>
+                    <p>Don't have an account?</p>
+                <h6>
+                    <a href="signup.html" class="text-blue-500 hover:underline">Signup</a>
+                </h6>
+                <div class="mt-4">
+                    <p>OR!</p>
+                    <button type="submit" class="h-10 flex w-full mt-2 bg-indigo-500 text-white py-2 rounded-lg hover:bg-gradient-to-r from-blue-800 to-indigo-900 transition duration-300 shadow-lg shadow-stone-500"><img src="icons\logos--facebook.png" alt="facebook icon" class="ml-20 mr-2">Login with Facebook</button>
+                    <button type="submit" class="h-10 flex w-full mt-4 bg-red-500 text-gray-100 py-2 rounded-lg hover:bg-gradient-to-r from-emerald-500 to-emerald-900 transition duration-300 shadow-lg shadow-stone-500"><img src="icons\skill-icons--gmail-light.png" alt="gmail icon" class="ml-20 mr-2">Login with Google</button>
+                </div>
+                </center>
+                
+            
+        </form>
+    </div>
+</body>
+</html>
